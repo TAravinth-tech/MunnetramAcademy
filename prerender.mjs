@@ -1,0 +1,11 @@
+import fs from 'fs';import path from 'path';
+const {render,routes,meta,headHtml,SITE}=await import('./dist-server/entry-server.js');
+const tpl=fs.readFileSync('dist/index.html','utf8');
+const page=u=>tpl.replace('<!--head-->',()=>headHtml(meta(u))).replace('<!--app-->',()=>render(u));
+const out=(f,s)=>{fs.mkdirSync(path.dirname(f),{recursive:true});fs.writeFileSync(f,s)};
+for(const r of routes)out(r==='/'?'dist/index.html':`dist${r}/index.html`,page(r));
+out('dist/404.html',page('/404-not-found'));
+out('dist/sitemap.xml',`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${routes.map(r=>`<url><loc>${SITE}${r}</loc></url>`).join('\n')}\n</urlset>\n`);
+out('dist/robots.txt',`User-agent: *\nAllow: /\nSitemap: ${SITE}/sitemap.xml\n`);
+fs.rmSync('dist-server',{recursive:true,force:true});
+console.log('Pre-rendered',routes.length,'routes + 404, sitemap.xml, robots.txt');
