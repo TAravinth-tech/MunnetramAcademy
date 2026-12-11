@@ -1,7 +1,7 @@
 // Change the domain here (one place). Sitemap, canonical and Open Graph URLs all use it.
 export const SITE = 'https://[YOUR-DOMAIN]';
-export const PHONE = '63812 16369', TEL = '+916381216369', EMAIL = 'aravintht721@gmail.com';
-export const WA = 'https://wa.me/916381216369';
+export const PHONE = '63812 16369', TEL = '+919597665269', EMAIL = 'aravintht721@gmail.com';
+export const WA = 'https://wa.me/919597665269';
 export const wa = t => WA + '?text=' + encodeURIComponent(t);
 // img = file in /public (change the extension here if yours is .png / .webp)
 const C = (name, slug, intro, m, img) => ({ name, slug, intro, img, modules: m.split(';').map(s => s.trim()) });
