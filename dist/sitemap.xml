@@ -1,13 +1,33 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://[YOUR-DOMAIN]/</loc></url>
-<url><loc>https://[YOUR-DOMAIN]/courses</loc></url>
-<url><loc>https://[YOUR-DOMAIN]/courses/ai-engineering</loc></url>
-<url><loc>https://[YOUR-DOMAIN]/courses/cyber-security</loc></url>
-<url><loc>https://[YOUR-DOMAIN]/courses/bioinformatics-computational-biology</loc></url>
-<url><loc>https://[YOUR-DOMAIN]/courses/robotics</loc></url>
-<url><loc>https://[YOUR-DOMAIN]/courses/ui-ux-design</loc></url>
-<url><loc>https://[YOUR-DOMAIN]/courses/clinical-genomics</loc></url>
-<url><loc>https://[YOUR-DOMAIN]/about</loc></url>
-<url><loc>https://[YOUR-DOMAIN]/contact</loc></url>
+  <url>
+    <loc>https://www.munnetramacademy.in/</loc>
+  </url>
+  <url>
+    <loc>https://www.munnetramacademy.in/courses</loc>
+  </url>
+  <url>
+    <loc>https://www.munnetramacademy.in/courses/ai-engineering</loc>
+  </url>
+  <url>
+    <loc>https://www.munnetramacademy.in/courses/cyber-security</loc>
+  </url>
+  <url>
+    <loc>https://www.munnetramacademy.in/courses/bioinformatics-computational-biology</loc>
+  </url>
+  <url>
+    <loc>https://www.munnetramacademy.in/courses/robotics</loc>
+  </url>
+  <url>
+    <loc>https://www.munnetramacademy.in/courses/gis-remote-sensing</loc>
+  </url>
+  <url>
+    <loc>https://www.munnetramacademy.in/courses/clinical-genomics</loc>
+  </url>
+  <url>
+    <loc>https://www.munnetramacademy.in/about</loc>
+  </url>
+  <url>
+    <loc>https://www.munnetramacademy.in/contact</loc>
+  </url>
 </urlset>

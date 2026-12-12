@@ -1,5 +1,5 @@
 // Change the domain here (one place). Sitemap, canonical and Open Graph URLs all use it.
-export const SITE = 'https://[YOUR-DOMAIN]';
+export const SITE = 'https://www.munnetramacademy.in';
 export const PHONE = '63812 16369', TEL = '+916381216369', EMAIL = 'aravintht721@gmail.com';
 export const WA = 'https://wa.me/916381216369';
 export const wa = t => WA + '?text=' + encodeURIComponent(t);
