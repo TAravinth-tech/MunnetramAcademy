@@ -1,6 +1,6 @@
 import {useEffect,useState} from 'react';
 import {Link,NavLink,Routes,Route,useLocation} from 'react-router-dom';
-import {courses,PHONE,TEL,WA,EMAIL} from './data.js';
+import {courses,PHONE,TEL,PHONE2,TEL2,WA,EMAIL} from './data.js';
 import {meta,applyHead} from './seo.js';
 import {Home,Courses,Course,About,Contact,NotFound} from './pages.jsx';
 
@@ -142,6 +142,7 @@ function Header(){
    <span>Online Training – Across Tamilnadu</span>
    <div className="r">
     <a href={'tel:'+TEL}><Ico d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/>{PHONE}</a>
+    <a href={'tel:'+TEL2}><Ico d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/>{PHONE2}</a>
     <a href={'mailto:'+EMAIL}><Ico d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zM22 6l-10 7L2 6"/>{EMAIL}</a>
    </div>
   </div></div>
@@ -282,7 +283,7 @@ function Footer(){
    <div>
     <h3>Get in Touch</h3>
     <ul className="mf-ct">
-     <li><span className="mf-ci"><FIco d={I.phone}/></span><div><small>Phone / WhatsApp</small><a href={'tel:'+TEL}>{PHONE}</a></div></li>
+     <li><span className="mf-ci"><FIco d={I.phone}/></span><div><small>Phone / WhatsApp</small><a href={'tel:'+TEL}>{PHONE}</a><br/><a href={'tel:'+TEL2}>{PHONE2}</a></div></li>
      <li><span className="mf-ci"><FIco d={I.mail}/></span><div><small>Email</small><a href={'mailto:'+EMAIL}>{EMAIL}</a></div></li>
      <li><span className="mf-ci"><FIco d={I.globe}/></span><div><small>Mode</small><span className="v">Online Training – Across Tamilnadu</span></div></li>
     </ul>

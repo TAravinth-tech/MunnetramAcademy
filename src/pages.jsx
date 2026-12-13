@@ -1,6 +1,6 @@
 import {useEffect,useState} from 'react';
 import {Link,useParams,useSearchParams} from 'react-router-dom';
-import {courses,why,steps,domains,faqs,offer,PHONE,TEL,EMAIL,WA,wa} from './data.js';
+import {courses,why,steps,domains,faqs,offer,PHONE,TEL,PHONE2,TEL2,EMAIL,WA,wa} from './data.js';
 
 const Sec=({t,alt,children})=><section className={'sec'+(alt?' alt':'')}><div className="wrap"><h2>{t}</h2>{children}</div></section>;
 const Cards=({list})=><div className="grid">{list.map(c=><Link key={c.slug} className="card" to={'/courses/'+c.slug} style={{padding:0,overflow:'hidden',display:'flex',flexDirection:'column'}}>
@@ -555,6 +555,7 @@ a.ct-i:hover{transform:translateY(-5px);box-shadow:0 20px 40px rgba(78,12,126,.2
 `;
 const ctInfo=[
  ['Phone / WhatsApp',PHONE,'tel:'+TEL,<><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></>],
+ ['Alternate Phone',PHONE2,'tel:'+TEL2,<><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></>],
  ['Email',EMAIL,'mailto:'+EMAIL,<><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></>],
  ['Training mode','Online Training – Across India',null,<><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></>]];
 const ctHelp=['Course curriculum','Batches and demo sessions','Fees and enrollment','Trainer expertise','Certification and projects'];

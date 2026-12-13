@@ -1,7 +1,7 @@
-import {SITE,courses,EMAIL,TEL} from './data.js';
+import {SITE,courses,EMAIL,TEL,TEL2} from './data.js';
 const N='Munnetram Academy';
 export const routes=['/','/courses',...courses.map(c=>'/courses/'+c.slug),'/about','/contact'];
-const org={'@context':'https://schema.org','@type':'EducationalOrganization',name:N,url:SITE+'/',logo:SITE+'/logo.png',slogan:'Learn • Grow • Achieve',email:EMAIL,telephone:TEL,areaServed:'India'};
+const org={'@context':'https://schema.org','@type':'EducationalOrganization',name:N,url:SITE+'/',logo:SITE+'/logo.png',slogan:'Learn • Grow • Achieve',email:EMAIL,telephone:[TEL,TEL2],areaServed:'India'};
 const pages={
 '/':['Online Professional Training Courses','Build practical, industry-relevant skills through expert-led online sessions, assignments and project-based learning. Courses Across Tamilnadu.','Home'],
 '/courses':['Online Courses','Explore online courses in AI engineering, cyber security, bioinformatics, robotics, GIS and remote sensing, and clinical genomics at Munnetram Academy.','Courses'],

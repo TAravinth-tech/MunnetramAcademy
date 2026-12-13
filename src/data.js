@@ -1,6 +1,6 @@
 // Change the domain here (one place). Sitemap, canonical and Open Graph URLs all use it.
 export const SITE = 'https://www.munnetramacademy.in';
-export const PHONE = '63812 16369', TEL = '+916381216369', EMAIL = 'aravintht721@gmail.com';
+export const PHONE = '63812 16369', TEL = '+916381216369', PHONE2 = '95976 65269', TEL2 = '+919597665269', EMAIL = 'munnetram06@gmail.com';
 export const WA = 'https://wa.me/916381216369';
 export const wa = t => WA + '?text=' + encodeURIComponent(t);
 // img = file in /public (change the extension here if yours is .png / .webp)
@@ -15,14 +15,9 @@ export const courses = [
 ];
 export const why = [['Industry-experienced professionals', 'Learn from working industry professionals, not just theory.'], ['Project-oriented training', 'Hands-on assignments and real-world projects.'], ['Structured Online Learning', 'Study online from anywhere in Tamilnadu.'], ['Multiple domains', 'Choose from courses across several training domains.'], ['Real-world and career focus', 'Skills aligned with industry needs and career goals.'], ['Career guidance', 'Support to help you plan your next career step.']];
 
-
-
-
 export const steps = ['Choose course', 'Contact us', 'Join online', 'Complete projects', 'Certificate upon successful course completion'];
 
 export const domains = ['AI & Emerging Technologies', 'Cyber Security & Digital Safety', 'Bioinformatics & Computational Biology', 'Clinical Genomics & Healthcare Technology', 'Robotics & Intelligent Automation', 'GIS, Remote Sensing & Geospatial Technology'];
-
-
 
 export const faqs = [['Are the classes online?', 'Yes. All training is delivered online and is available Across Tamilnadu.'], ['Will I get a certificate?', 'Completion certificates are provided for eligible learners.'], ['Who are the trainers?', 'Our trainers are experienced working professionals.'], ['What are the fees and batch dates?', 'Please contact us for fees and batch details.']];
 export const offer = ['Industry-oriented training', 'Expert-led sessions by working professionals', 'Hands-on assignments and real-world projects', 'Online flexibility', 'Career guidance', 'Completion certificates for eligible learners'];
